@@ -1,44 +1,141 @@
-<p align="center">
-  <img src="header.svg" alt="Faiz Khan - CSE student, AI and backend developer, CGPA 8.39" width="100%" />
-</p>
+<h1 align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=Hi,+I'm+Faiz+Khan;CSE+Student;AI+and+Backend+Developer;Multi-Agent+Systems+and+RAG" alt="Typing SVG" />
+</h1>
+
+```bash
+$ neofetch
+```
+
+<div align="left">
+
+```
+                   -`                    faiz@github
+                  .o+`                   -----------
+                 `ooo/                   OS: Computer Engineering Student
+                `+oooo:                  Kernel: TSEC Mumbai (CGPA: 8.39)
+               `+oooooo:                 Uptime: since 2023
+               -+oooooo+:                Shell: Python, C/C++, SQL
+             `/:-:++oooo+:               DE: AI & Backend Development
+            `/++++/+++++++:              WM: Multi-Agent Systems, RAG
+           `/++++++++++++++:             Theme: Hackathon Champion (7x)
+          `/+++ooooooooooooo/`           Icons: Deloitte SDE Intern
+         ./ooosssso++osssssso+`          Terminal: FastAPI, FAISS, Redis
+        .oossssso-````/ossssss+`         CPU: Problem Solver
+       -osssssso.      :ssssssso.        GPU: LLM Pipeline Builder
+      :osssssss/        osssso+++.       Memory: Always Learning
+     /ossssssss/        +ssssooo/-       
+   `/ossssso+/:-        -:/+osssso+-     
+  `+ssssooo/-`          `.-/+ooosso:`    
+ `++ooo+/-                /+++++++:`     
+ ./:-.                   `-`              
+```
+
+</div>
+
+```bash
+$ htop
+```
+
+<div align="left">
+
+```
+Current Processes
+PID   USER    COMMAND
+1337  faiz    Multi-agent debate and adjudication pipelines
+2048  faiz    FastAPI backends and audit analytics
+4096  faiz    RAG systems and vector search (FAISS)
+8192  faiz    LLM-orchestrated trading and automation workflows
+```
+
+</div>
+
+
+
+```bash
+$ cat /etc/os-release
+```
+
+<div align="center">
+
+### About Me
+
+**Education:** BE Computer Science @ TSEC Mumbai (CGPA: 8.39/10), 2023-2027  
+**Currently working on:** Multi-agent systems, RAG pipelines, and audit and trading automation  
+**Ask me about:** Python, FastAPI, RAG, multi-agent systems, vector databases  
+
+</div>
+
+```bash
+$ cat ~/.achievements
+```
+
+<div align="center">
+
+```
+Deloitte National Hackathon: selected among 100 of 21,910 registrants, awarded a Deloitte internship
+7x Hackathon Winner across national and inter-college competitions
+2025  1st Place - Depression Detection System (Codeissance 2025)
+2024  1st Place - DOC.AI (48hr Hackathon - RAG + LLaMA 3)
+Agonistic Meritocracy: a constitutional governance framework (SSRN)
+```
+
+**Certifications:** Python in Data Science (IIT Madras) | SQL (HackerRank) | CS50 SQL (HarvardX)
+
+</div>
+
+```bash
+$ which social_networks
+```
+
+<div align="center">
 
 <p align="center">
-  <img src="bar-spec.svg" alt="01 Spec sheet" width="100%" />
-  <img src="spec.svg" alt="Spec sheet: Computer Engineering Student at TSEC Mumbai (CGPA 8.39), Python, C/C++, SQL, AI and backend development, multi-agent systems, RAG, Deloitte SDE Intern, FastAPI, FAISS, Redis" width="100%" />
+<a href="https://github.com/calvincandiec137" target="blank">
+  <img align="center" src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+<a href="https://www.linkedin.com/in/faiz-khan-yw" target="blank">
+  <img align="center" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://leetcode.com/u/f_aizkhan/" target="blank">
+  <img align="center" src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+</a>
+<a href="mailto:khan.faiz.momin@gmail.com" target="blank">
+  <img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+</a>
+<a href="https://portfolio-beryl-three-33.vercel.app/" target="blank">
+  <img align="center" src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+</a>
 </p>
 
-<p align="center">
-  <img src="bar-running.svg" alt="02 Now running" width="100%" />
-  <img src="running.svg" alt="Current processes: multi-agent debate and adjudication pipelines, FastAPI backends and audit analytics, RAG systems and vector search (FAISS), LLM-orchestrated trading and automation workflows" width="100%" />
-</p>
+</div>
+
+```bash
+$ df -h /dev/skills
+```
+
+<div align="center">
+
+### Technology Stack
 
 <p align="center">
-  <img src="bar-about.svg" alt="03 About me" width="100%" />
-  <img src="about.svg" alt="Education: BE Computer Science at TSEC Mumbai (CGPA 8.39/10), 2023-2027. Currently working on multi-agent systems, RAG pipelines, and audit and trading automation. Ask me about Python, FastAPI, RAG, multi-agent systems, vector databases" width="100%" />
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,fastapi,flask,react,mysql,sqlite,redis,aws,linux,git&theme=dark" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/FAISS-FF6B6B?style=for-the-badge&logo=meta&logoColor=white" />
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
 </p>
 
-<p align="center">
-  <img src="bar-wins.svg" alt="04 Wins" width="100%" />
-  <img src="wins.svg" alt="Deloitte National Hackathon: selected among 100 of 21,910 registrants, awarded a Deloitte internship. 6x hackathon winner. 1st place Depression Detection System (Codeissance 2025). 1st place DOC.AI (2024). Agonistic Meritocracy on SSRN. Certifications: Python in Data Science (IIT Madras), SQL (HackerRank), CS50 SQL (HarvardX)" width="100%" />
-</p>
+</div>
 
-<p align="center">
-  <img src="bar-stack.svg" alt="05 Tech stack" width="100%" />
-  <img src="stack.svg" alt="Python, C, C++, FastAPI, Flask, React, MySQL, SQLite, Redis, AWS, Linux, Git, Streamlit, LangChain, FAISS, n8n, Postman" width="100%" />
-</p>
+```bash
+$ figlet -f slant "Thanks for visiting!"
+```
 
-<p align="center">
-  <img src="bar-connect.svg" alt="06 Connect" width="100%" />
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://github.com/calvincandiec137"><img src="btn-github.svg" alt="GitHub" height="62" /></a>
-  <a href="https://www.linkedin.com/in/faiz-khan-yw"><img src="btn-linkedin.svg" alt="LinkedIn" height="62" /></a>
-  <a href="https://leetcode.com/u/f_aizkhan/"><img src="btn-leetcode.svg" alt="LeetCode" height="62" /></a>
-  <a href="mailto:khan.faiz.momin@gmail.com"><img src="btn-email.svg" alt="Email" height="62" /></a>
-  <a href="https://portfolio-beryl-three-33.vercel.app/"><img src="btn-portfolio.svg" alt="Portfolio" height="62" /></a>
-</p>
+  *"Building multi-agent systems and RAG pipelines, and turning AI research into production-ready APIs."*
 
-<p align="center">
-  <img src="footer.svg" alt="Building multi-agent systems and RAG pipelines, and turning AI research into production-ready APIs. Thanks for visiting!" width="100%" />
-</p>
+</div>
