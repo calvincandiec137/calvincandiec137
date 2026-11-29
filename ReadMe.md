@@ -1,229 +1,44 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=00FF41&center=true&vCenter=true&width=435&lines=Hi+%F0%9F%91%8B%2C+I'm+Faiz+Khan;CSE+Student;AI+%26+Backend+Developer;Terminal+Enthusiast" alt="Typing SVG" />
-</h1>
-
-```bash
-$ neofetch
-```
-
-<div align="left">
-
-```
-                   -`                    faiz@github
-                  .o+`                   -----------
-                 `ooo/                   OS: Computer Engineering Student
-                `+oooo:                  Kernel: TSEC Mumbai (CGPA: 8.25)
-               `+oooooo:                 Uptime: since 2023
-               -+oooooo+:                Shell: Python, C/C++, Golang
-             `/:-:++oooo+:               DE: AI & Backend Development
-            `/++++/+++++++:              WM: RAG Systems Expert
-           `/++++++++++++++:             Theme: Hackathon Champion 🥇
-          `/+++ooooooooooooo/`           Icons: LenDen AI + DOC.AI
-         ./ooosssso++osssssso+`          Terminal: Vector DB Optimizer
-        .oossssso-````/ossssss+`         CPU: Problem Solver
-       -osssssso.      :ssssssso.        GPU: ML Model Trainer
-      :osssssss/        osssso+++.       Memory: Always Learning
-     /ossssssss/        +ssssooo/-       
-   `/ossssso+/:-        -:/+osssso+-     
-  `+ssssooo/-`          `.-/+ooosso:`    
- `++ooo+/-                /+++++++:`     
- ./:-.                   `-`              
-```
-
-</div>
-
-```bash
-$ htop
-```
-
-<div align="left">
-
-```  
-💻 Current Processes
-PID   USER    COMMAND                          CPU%   MEM%
-1337  faiz    RAG & Vector DB Systems          95.2   [████████████████████████████]
-2048  faiz    FastAPI Backend Development      89.7   [██████████████████████████░░]
-4096  faiz    Database Query Optimization      87.5   [████████████████████████░░░░]
-8192  faiz    ML Audio Processing              82.3   [█████████████████████░░░░░░░]
-```
-
-</div>
-
-```bash
-$ lscpu
-```
-
-<div align="left">
-
-```
-🛠️ Technical Specifications
-
-**Core Languages:**
-Python    ████████████████████████████ 
-C/C++     ███████████████████████░░░░░ 
-Golang    ██████████████████████░░░░░░ 
-SQL       ████████████████████████░░░░ 
-```
-
-**Backend & APIs:**
-```
-FastAPI    ████████████████████████░░░
-Flask      ███████████████████████░░░░
-Streamlit  ██████████████████████░░░░░
-React      ████████████████████░░░░░░░
-```
-
-**Database Stack:**
-```
-PostgreSQL ████████████████████████░░
-MongoDB    ██████████████████████░░░░ 
-MySQL      ███████████████████████░░░ 
-SQLite     ███████████████████████░░░ 
-Redis      █████████████████████░░░░░ 
-FAISS      ██████████████████████░░░░ 
-```
-
-**AI/ML & Data Science:**
-```
-NumPy      ████████████████████████░░
-pandas     ███████████████████████░░░
-scikit-learn ██████████████████████░░░
-AWS Bedrock  ████████████████████░░░░░
-```
-
-</div>
-
-```bash
-$ cat /etc/os-release
-```
-
-<div align="center">
-
-### 🎯 About Me
-
-🎓 **Education:** BE Computer Science @ TSEC Mumbai (CGPA: 8.25/10)  
-🔭 **Currently working on:** RAG Systems, Trading APIs & ML Audio Processing  
-🌱 **Currently learning:** Advanced Vector Databases, System Design & Cloud Architecture  
-🏆 **Recent Wins:** 2× 1st Place (DOC.AI Hackathon + Depression Detection System)  
-💬 **Ask me about:** Python, RAG, FastAPI, Vector Databases, Trading Automation  
-⚡ **Fun fact:** I optimize everything - from embeddings to trading algorithms!  
-
-</div>
-
-```bash
-$ which social_networks
-```
-
-<div align="center">
-
 <p align="center">
-<a href="https://github.com/calvincandiec137" target="blank">
-  <img align="center" src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-<a href="https://leetcode.com/u/f_aizkhan/" target="blank">
-  <img align="center" src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
-</a>
-<a href="mailto:faizkhanmominshama@gmail.com" target="blank">
-  <img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-</a>
+  <img src="assets/header.svg" alt="Faiz Khan - CSE student, AI and backend developer, CGPA 8.39" width="100%" />
 </p>
 
-</div>
-
-```bash
-$ df -h /dev/skills
-```
-
-<div align="center">
-
-### 🧰 Technology Stack
-
-**Backend & APIs:**
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,flask&theme=dark" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
-  <img src="https://img.shields.io/badge/Cursor-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
+  <img src="assets/bar-spec.svg" alt="01 Spec sheet" width="100%" />
+  <img src="assets/spec.svg" alt="Spec sheet: Computer Engineering Student at TSEC Mumbai (CGPA 8.39), Python, C/C++, SQL, AI and backend development, multi-agent systems, RAG, Deloitte SDE Intern, FastAPI, FAISS, Redis" width="100%" />
 </p>
 
-**AI & Vector Databases:**
 <p align="center">
-  <img src="https://img.shields.io/badge/AWS_Bedrock-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white" />
-  <img src="https://img.shields.io/badge/FAISS-FF6B6B?style=for-the-badge&logo=meta&logoColor=white" />
-  <img src="https://img.shields.io/badge/Claude-8E75B2?style=for-the-badge&logo=anthropic&logoColor=white" />
+  <img src="assets/bar-running.svg" alt="02 Now running" width="100%" />
+  <img src="assets/running.svg" alt="Current processes: multi-agent debate and adjudication pipelines, FastAPI backends and audit analytics, RAG systems and vector search (FAISS), LLM-orchestrated trading and automation workflows" width="100%" />
 </p>
 
-**Data Science & ML:**
 <p align="center">
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" />
+  <img src="assets/bar-about.svg" alt="03 About me" width="100%" />
+  <img src="assets/about.svg" alt="Education: BE Computer Science at TSEC Mumbai (CGPA 8.39/10), 2023-2027. Currently working on multi-agent systems, RAG pipelines, and audit and trading automation. Ask me about Python, FastAPI, RAG, multi-agent systems, vector databases" width="100%" />
 </p>
 
-**Databases:**
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=postgresql,mongodb,mysql,sqlite,redis&theme=dark" />
+  <img src="assets/bar-wins.svg" alt="04 Wins" width="100%" />
+  <img src="assets/wins.svg" alt="Deloitte National Hackathon: selected among 100 of 21,910 registrants, awarded a Deloitte internship. 6x hackathon winner. 1st place Depression Detection System (Codeissance 2025). 1st place DOC.AI (2024). Agonistic Meritocracy on SSRN. Certifications: Python in Data Science (IIT Madras), SQL (HackerRank), CS50 SQL (HarvardX)" width="100%" />
 </p>
 
-**Languages & Tools:**
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,golang,react,linux,git&theme=dark" />
+  <img src="assets/bar-stack.svg" alt="05 Tech stack" width="100%" />
+  <img src="assets/stack.svg" alt="Python, C, C++, FastAPI, Flask, React, MySQL, SQLite, Redis, AWS, Linux, Git, Streamlit, LangChain, FAISS, n8n, Postman" width="100%" />
 </p>
 
-</div>
+<p align="center">
+  <img src="assets/bar-connect.svg" alt="06 Connect" width="100%" />
+</p>
 
-```bash
-$ cat ~/.achievements
-```
+<p align="center">
+  <a href="https://github.com/calvincandiec137"><img src="assets/btn-github.svg" alt="GitHub" height="62" /></a>
+  <a href="https://www.linkedin.com/in/faiz-khan-yw"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="62" /></a>
+  <a href="https://leetcode.com/u/f_aizkhan/"><img src="assets/btn-leetcode.svg" alt="LeetCode" height="62" /></a>
+  <a href="mailto:khan.faiz.momin@gmail.com"><img src="assets/btn-email.svg" alt="Email" height="62" /></a>
+  <a href="https://portfolio-beryl-three-33.vercel.app/"><img src="assets/btn-portfolio.svg" alt="Portfolio" height="62" /></a>
+</p>
 
-<div align="center">
-  
-### 🏆 Unlocked Achievements
-
-```
-🥇 2025  1st Place - Depression Detection System (Codeissance 2025)
-🥇 2024  1st Place - DOC.AI (48hr Hackathon - RAG + LLaMA 3)
-🎓 2024  CS50SQL Certified - Harvard University  
-📊 2024  Python in Data Science - IIT Madras (NPTEL)
-💾 2024  SQL Certified - HackerRank
-🎯 2023  Started BE Computer Science @ TSEC Mumbai
-```
-
-</div>
-
-```bash
-$ ls -la ~/projects
-```
-
-<div align="center">
-
-### 🚀 Featured Projects
-
-**LenDen AI Chatbot** - RAG-powered chatbot with AWS Bedrock + FAISS  
-`90% query accuracy | 50% faster responses | CSV bulk testing`
-
-**Goodwill Copy Trader** - Automated multi-account trade replication  
-`100% order sync | Real-time mirroring | Excel-based config`
-
-**Depression Detection System** - Multi-modal mental health AI  
-`Acoustic + linguistic analysis | GCP deployment | Agentic AI`
-
-</div>
-
-```bash
-$ iostat
-```
-
-```bash
-$ figlet -f slant "Thanks for visiting!"
-```
-
-<div align="center">
-  
-  *"Building RAG systems, optimizing queries, and turning AI research into production-ready APIs."*
-  
-  ---
-  
-  **Ready for the next challenge!** 🚀
-  
-</div>
+<p align="center">
+  <img src="assets/footer.svg" alt="Building multi-agent systems and RAG pipelines, and turning AI research into production-ready APIs. Thanks for visiting!" width="100%" />
+</p>
